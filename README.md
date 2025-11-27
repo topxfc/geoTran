@@ -1,9 +1,18 @@
-<<<<<<< HEAD
-# Vue 3 + TypeScript + Vite
+# Vue 3 + TypeScript + Vite + Naive UI: GeoTransform Visualizer
+A simple web tool for visualizing geometric transformation
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Tech Stack
+- Vue 3 + TypeScript: Type-safe and efficient development
+- Vite: Fast hot module replacement (HMR) for optimized workflow
+- Naive UI: Clean and accessible component library
+- Web Canvas: Low-level graphics rendering & animation
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
-=======
-# geoTran
->>>>>>> cd4b66d62497967b31e74c0efe371d72a5011e7d
+## Getting Started
+1. Clone the repo:
+```bash
+    git clone https://github.com/topxfc/geoTran.git
+    cd geoTran
+    npm install
+    npm run dev
+```
+
